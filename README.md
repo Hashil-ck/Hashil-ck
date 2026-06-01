@@ -55,9 +55,11 @@
 
 <br/>
 
-## 📊 GitHub Analytics
+## 🚀 Engineering Impact & Production Metrics
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hashil-ck&show_icons=true&theme=tokyonight" alt="Hashil's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hashil-ck&layout=compact&theme=tokyonight" alt="Hashil's Top Languages" />
-</div>
+*Here is what I focus on delivering:*
+
+* **🏗️ Architecture & Microservices:** Designing high-throughput systems utilizing **NestJS**, **gRPC**, and robust microservice architectures built for fault tolerance and loose coupling.
+* **⚡ Frontend Performance Optimization:** Architecting production web applications using **Next.js** and advanced state management primitives (**TanStack Query**), maintaining high Core Web Vitals and low Time-to-Interactive metrics.
+* **🗄️ Relational Data Modeling:** Engineering clean, strictly-typed data layers using **Prisma ORM** over multi-tenant **PostgreSQL** and non-relational database structures.
+* **🎨 Design System Implementation:** Building complex, modular user interfaces rapidly by scaling customized token systems across **Tailwind CSS**, **Mantine UI**, and **shadcn/ui**.
